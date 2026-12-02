@@ -6088,6 +6088,12 @@ body.environment--macos, body.environment--browser, body.environment--windows, b
 .primary-protections .padding-x.protection-toggle--on {
   background-color: var(--pd-toggle-bg);
 }
+.primary-protections .protection-toggle--notice .protection-toggle__row:not(.protection-toggle__row--alt) {
+  background-color: #fff0c2;
+}
+.body--theme-dark .primary-protections .protection-toggle--notice .protection-toggle__row:not(.protection-toggle__row--alt) {
+  background-color: rgba(255, 222, 122, 0.18);
+}
 .environment--ios .primary-protections .protection-toggle__row:not(.protection-toggle__row--alt), .environment--android .primary-protections .protection-toggle__row:not(.protection-toggle__row--alt) {
   box-sizing: border-box;
   min-height: 48px;

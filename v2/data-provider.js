@@ -22,6 +22,7 @@ import { useNav } from './navigation';
  * @property {boolean} isBroken
  * @property {boolean} isAllowlisted
  * @property {boolean} isDenylisted
+ * @property {boolean} userScriptsMainFrameOnly
  * @property {boolean} displayBrokenUI
  * @property {boolean} isaMajorTrackingNetwork
  * @property {boolean} disabled
@@ -42,6 +43,7 @@ export class DataChannel extends EventTarget {
     isBroken = false;
     isAllowlisted = false;
     isDenylisted = false;
+    userScriptsMainFrameOnly = false;
     displayBrokenUI = false;
     isaMajorTrackingNetwork = false;
     // always disabled by default
@@ -142,6 +144,7 @@ export class DataChannel extends EventTarget {
             this.domain = 'new tab'; // tab can be null for firefox new tabs
         } else {
             this.initAllowlisted(this.tab.protections.allowlisted, this.tab.protections.denylisted);
+            this.userScriptsMainFrameOnly = Boolean(this.tab.protections.userScriptsMainFrameOnly);
             if (this.tab.specialDomainName) {
                 this.domain = this.tab.specialDomainName; // eg "extensions", "options", "new tab"
             } else {
@@ -225,6 +228,7 @@ export class DataChannel extends EventTarget {
             isBroken: this.isBroken,
             isAllowlisted: this.isAllowlisted,
             isDenylisted: this.isDenylisted,
+            userScriptsMainFrameOnly: this.userScriptsMainFrameOnly,
             displayBrokenUI: this.displayBrokenUI,
             isaMajorTrackingNetwork: this.isaMajorTrackingNetwork,
             disabled: this.disabled,

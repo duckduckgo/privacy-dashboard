@@ -402,6 +402,10 @@ export interface ProtectionsStatus {
    * Is the current domain in the user's `denylist` - meaning, did the user override our remote/privacy config?
    */
   denylisted: boolean;
+  /**
+   * Were the page's user scripts limited to the main frame to help it load? Independent of the protections toggle.
+   */
+  userScriptsMainFrameOnly?: boolean;
 }
 /**
  * This describes the payload required to set the locale
