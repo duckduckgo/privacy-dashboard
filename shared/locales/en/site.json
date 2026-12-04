@@ -23,6 +23,10 @@
         "title": "We temporarily turned Privacy Protections off as they appear to be breaking this site.",
         "note": "Headline when privacy protections are disabled by DDG"
     },
+    "userScriptsMainFrameOnly": {
+        "title": "To help this page load, our protection scripts are off inside embedded content on this page. Tracker blocking stays on.",
+        "note": "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+    },
     "protectionsDisabledRemoteOverride": {
         "title": "We recommend disabling Privacy Protections for this site to prevent the site from breaking.",
         "note": "Headline when privacy protections are disabled by user"
