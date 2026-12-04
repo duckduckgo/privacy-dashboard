@@ -12,6 +12,7 @@ import { ProtectionToggleView, useToggleState } from '../components/toggle';
  * @property {boolean} isAllowlisted
  * @property {boolean} isBroken
  * @property {boolean} isDenylisted
+ * @property {boolean} [userScriptsMainFrameOnly]
  * @property {boolean} protectionsEnabled
  * @property {import("../platform-features.mjs").PlatformFeatures} features
  */
@@ -77,6 +78,7 @@ export function ProtectionHeader({ model, initialState, toggle, children, ...res
             <div class="card-list--bordered">
                 {model.isBroken && <HeaderDisabled model={model} state={state} toggle={toggle} />}
                 {!model.isBroken && <HeaderDefault model={model} state={state} toggle={toggle} />}
+                {model.userScriptsMainFrameOnly && <div className="note note--nested">{ns.site('userScriptsMainFrameOnly.title')}</div>}
             </div>
             <ProtectionContext.Provider
                 value={{
@@ -112,6 +114,16 @@ export function ProtectionHeaderText() {
 }
 
 /**
+ * Yellow, like the note below it, when the page's user scripts run in the main frame only; green when protections are on.
+ * @param {boolean} active
+ * @param {boolean} [userScriptsMainFrameOnly]
+ */
+function toggleClassName(active, userScriptsMainFrameOnly) {
+    if (userScriptsMainFrameOnly) return 'protection-toggle protection-toggle--notice';
+    return active ? 'protection-toggle protection-toggle--on' : 'protection-toggle';
+}
+
+/**
  * @param {object} props
  * @param {UIState} props.state
  * @param {MigrationModel} props.model
@@ -123,7 +135,7 @@ function HeaderDefault(props) {
     // the green row follows the switch (optimistic state), not the model, which only updates after the round trip to native
     const [toggleState, toggle] = useToggleState(props.model, props.toggle);
     return (
-        <div className={toggleState.active ? 'protection-toggle protection-toggle--on' : 'protection-toggle'}>
+        <div className={toggleClassName(toggleState.active, props.model.userScriptsMainFrameOnly)}>
             <div className="protection-toggle__row">
                 <ProtectionToggleView toggleState={toggleState} toggle={toggle} />
             </div>
