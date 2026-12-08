@@ -24,8 +24,12 @@
         "note": "Headline when privacy protections are disabled by DDG"
     },
     "userScriptsMainFrameOnly": {
-        "title": "To help this page load, our protection scripts are off inside embedded content on this page. Tracker blocking stays on.",
+        "title": "To help this page load, our protection scripts are off inside embedded content on this page.",
         "note": "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+    },
+    "userScriptsMainFrameOnlyTrackerBlocking": {
+        "title": "Tracker blocking stays on.",
+        "note": "Appended to the note about protection scripts being off inside embedded content, only while Privacy Protections are on for the site"
     },
     "protectionsDisabledRemoteOverride": {
         "title": "We recommend disabling Privacy Protections for this site to prevent the site from breaking.",
