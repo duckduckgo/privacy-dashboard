@@ -16290,7 +16290,7 @@
       /** @type {UIState} */
       initial
     );
-    return /* @__PURE__ */ y("div", { ...rest }, /* @__PURE__ */ y("div", { class: "card-list--bordered" }, model.isBroken && /* @__PURE__ */ y(HeaderDisabled, { model, state, toggle }), !model.isBroken && /* @__PURE__ */ y(HeaderDefault, { model, state, toggle }), model.userScriptsMainFrameOnly && /* @__PURE__ */ y("div", { className: "note note--nested" }, ns.site("userScriptsMainFrameOnly.title"))), /* @__PURE__ */ y(
+    return /* @__PURE__ */ y("div", { ...rest }, /* @__PURE__ */ y("div", { class: "card-list--bordered" }, model.isBroken && /* @__PURE__ */ y(HeaderDisabled, { model, state, toggle }), !model.isBroken && /* @__PURE__ */ y(HeaderDefault, { model, state, toggle }), model.userScriptsMainFrameOnly && /* @__PURE__ */ y(UserScriptsMainFrameOnlyNote, null)), /* @__PURE__ */ y(
       ProtectionContext.Provider,
       {
         value: {
@@ -16302,16 +16302,22 @@
       children
     ));
   }
-  function toggleClassName(active, userScriptsMainFrameOnly) {
-    if (userScriptsMainFrameOnly)
-      return "protection-toggle protection-toggle--notice";
-    return active ? "protection-toggle protection-toggle--on" : "protection-toggle";
+  function UserScriptsMainFrameOnlyNote() {
+    return /* @__PURE__ */ y("div", { className: "note note--nested note--inline-warning" }, /* @__PURE__ */ y("svg", { className: "note__icon", width: "24", height: "24", viewBox: "0 0 24 24", "aria-hidden": "true" }, /* @__PURE__ */ y(
+      "path",
+      {
+        "fill-rule": "evenodd",
+        "clip-rule": "evenodd",
+        fill: "currentColor",
+        d: "M8.15719 4.27274C9.82106 1.23884 14.1794 1.23884 15.8433 4.27275L21.4573 14.5093C23.0592 17.4303 20.9457 21 17.6142 21H6.38627C3.05484 21 0.941261 17.4303 2.5432 14.5093L8.15719 4.27274ZM10.7831 7.65621C10.7652 7.29922 11.0498 7 11.4073 7H12.5932C12.9506 7 13.2353 7.29922 13.2174 7.65621L12.9674 12.6562C12.9508 12.9888 12.6763 13.25 12.3432 13.25H11.6573C11.3242 13.25 11.0497 12.9888 11.0331 12.6562L10.7831 7.65621ZM13.2502 15.75C13.2502 16.4404 12.6906 17 12.0002 17C11.3099 17 10.7502 16.4404 10.7502 15.75C10.7502 15.0596 11.3099 14.5 12.0002 14.5C12.6906 14.5 13.2502 15.0596 13.2502 15.75Z"
+      }
+    )), /* @__PURE__ */ y("p", { className: "note__text" }, ns.site("userScriptsMainFrameOnly.title")));
   }
   function HeaderDefault(props) {
     const text = ns.site("websiteNotWorkingAdvice.title");
     const showHelp = props.state === "site-not-working" && !props.model.isAllowlisted;
     const [toggleState, toggle] = useToggleState(props.model, props.toggle);
-    return /* @__PURE__ */ y("div", { className: toggleClassName(toggleState.active, props.model.userScriptsMainFrameOnly) }, /* @__PURE__ */ y("div", { className: "protection-toggle__row" }, /* @__PURE__ */ y(ProtectionToggleView, { toggleState, toggle })), showHelp && /* @__PURE__ */ y("div", { className: "protection-toggle__row protection-toggle__row--alt" }, text));
+    return /* @__PURE__ */ y("div", { className: toggleState.active ? "protection-toggle protection-toggle--on" : "protection-toggle" }, /* @__PURE__ */ y("div", { className: "protection-toggle__row" }, /* @__PURE__ */ y(ProtectionToggleView, { toggleState, toggle })), showHelp && /* @__PURE__ */ y("div", { className: "protection-toggle__row protection-toggle__row--alt" }, text));
   }
   function HeaderDisabled(props) {
     let text = i18n.t("site:protectionsDisabledRemote.title");
