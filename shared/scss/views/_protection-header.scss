@@ -86,15 +86,6 @@
         background-color: var(--pd-toggle-bg);
     }
 
-    // Matches the note under the toggle while the page's user scripts run in the main frame only
-    .protection-toggle--notice .protection-toggle__row:not(.protection-toggle__row--alt) {
-        background-color: $color-yellow;
-
-        .body--theme-dark & {
-            background-color: $color-yellow--dark;
-        }
-    }
-
     .protection-toggle__row:not(.protection-toggle__row--alt) {
         .environment--ios &,
         .environment--android & {
