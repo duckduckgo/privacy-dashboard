@@ -72,13 +72,15 @@ export function ProtectionHeader({ model, initialState, toggle, children, ...res
         }
     }
     const [state, setState] = useState(/** @type {UIState} */ (initial));
+    // the header and the note follow the switch (optimistic state), not the model, which only updates after the round trip to native
+    const [toggleState, onToggle] = useToggleState(model, toggle);
 
     return (
         <div {...rest}>
             <div class="card-list--bordered">
-                {model.isBroken && <HeaderDisabled model={model} state={state} toggle={toggle} />}
-                {!model.isBroken && <HeaderDefault model={model} state={state} toggle={toggle} />}
-                {model.userScriptsMainFrameOnly && <UserScriptsMainFrameOnlyNote protectionsEnabled={model.protectionsEnabled} />}
+                {model.isBroken && <HeaderDisabled model={model} state={state} toggleState={toggleState} toggle={onToggle} />}
+                {!model.isBroken && <HeaderDefault model={model} state={state} toggleState={toggleState} toggle={onToggle} />}
+                {model.userScriptsMainFrameOnly && <UserScriptsMainFrameOnlyNote protectionsEnabled={toggleState.active} />}
             </div>
             <ProtectionContext.Provider
                 value={{
@@ -115,7 +117,7 @@ export function ProtectionHeaderText() {
 
 /**
  * Warns, under the protections toggle, that the page's user scripts run in the main frame only.
- * Says tracker blocking stays on only while protections are on.
+ * Says tracker blocking stays on only while the switch shows protections on.
  * @param {object} props
  * @param {boolean} props.protectionsEnabled
  */
@@ -142,13 +144,13 @@ function UserScriptsMainFrameOnlyNote({ protectionsEnabled }) {
  * @param {object} props
  * @param {UIState} props.state
  * @param {MigrationModel} props.model
+ * @param {ToggleState} props.toggleState
  * @param {() => void} props.toggle
  */
 function HeaderDefault(props) {
     const text = ns.site('websiteNotWorkingAdvice.title');
     const showHelp = props.state === 'site-not-working' && !props.model.isAllowlisted;
-    // the green row follows the switch (optimistic state), not the model, which only updates after the round trip to native
-    const [toggleState, toggle] = useToggleState(props.model, props.toggle);
+    const { toggleState, toggle } = props;
     return (
         <div className={toggleState.active ? 'protection-toggle protection-toggle--on' : 'protection-toggle'}>
             <div className="protection-toggle__row">
@@ -163,6 +165,7 @@ function HeaderDefault(props) {
  * @param {object} props
  * @param {UIState} props.state
  * @param {MigrationModel} props.model
+ * @param {ToggleState} props.toggleState
  * @param {() => void} props.toggle
  */
 function HeaderDisabled(props) {
@@ -170,7 +173,7 @@ function HeaderDisabled(props) {
     if (props.model.isDenylisted) {
         text = i18n.t('site:protectionsDisabledRemoteOverride.title');
     }
-    const [toggleState, toggle] = useToggleState(props.model, props.toggle);
+    const { toggleState, toggle } = props;
     return (
         <>
             <div className={toggleState.active ? 'padding-x padding-y--reduced protection-toggle--on' : 'padding-x padding-y--reduced'}>
