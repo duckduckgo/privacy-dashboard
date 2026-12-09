@@ -20,8 +20,8 @@
     }
 }
 
-// A warning row under the protections toggle: icon and short text.
-.note--inline-warning {
+// An info row under the protections toggle: icon and short text, on the page background.
+.note--inline-info {
     display: flex;
     align-items: center;
     gap: 16px;
@@ -30,10 +30,11 @@
     font-size: 13px;
     line-height: 18px;
     letter-spacing: -0.08px;
+    // The page background, not the toggle's tinted one, as in the design
+    background: $white;
 
     .body--theme-dark & {
-        // Over the page background, not the toggle's tinted one, as in the design
-        background: linear-gradient($color-yellow--dark, $color-yellow--dark), $color-gray-90;
+        background: $color-gray-90;
         border-top-color: rgba(255, 255, 255, 0.09);
     }
 }
