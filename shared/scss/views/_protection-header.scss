@@ -78,6 +78,11 @@
         .environment--browser & {
             border-radius: 16px;
         }
+
+        // The info note is on the page background, so the card needs an edge
+        &:has(.note--inline-info) {
+            border: 1px solid var(--pd-list-border);
+        }
     }
 
     // HeaderDefault tints its row, HeaderDisabled (broken site, extension only can turn it ON) tints its wrapper

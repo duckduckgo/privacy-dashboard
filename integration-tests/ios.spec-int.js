@@ -63,7 +63,7 @@ test.describe('main-frame-only note', () => {
         const dash = await DashboardPage.webkit(page);
         await dash.reducedMotion();
         await dash.addState([state]);
-        const note = page.getByTestId('protectionHeader').locator('.note--inline-warning');
+        const note = page.getByTestId('protectionHeader').locator('.note--inline-info');
         await expect(note).toContainText('Tracker blocking remains on.');
         // no new data arrives from native here, so the note must follow the switch, not the model
         await dash.toggleProtectionsOff();
