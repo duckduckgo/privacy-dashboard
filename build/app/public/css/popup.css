@@ -5831,7 +5831,7 @@ body.environment--macos, body.environment--browser, body.environment--windows, b
   background: rgba(85, 127, 243, 0.18);
 }
 
-.note--inline-warning {
+.note--inline-info {
   display: flex;
   align-items: center;
   gap: 16px;
@@ -5840,9 +5840,10 @@ body.environment--macos, body.environment--browser, body.environment--windows, b
   font-size: 13px;
   line-height: 18px;
   letter-spacing: -0.08px;
+  background: #ffffff;
 }
-.body--theme-dark .note--inline-warning {
-  background: linear-gradient(rgba(255, 222, 122, 0.18), rgba(255, 222, 122, 0.18)), #222;
+.body--theme-dark .note--inline-info {
+  background: #222;
   border-top-color: rgba(255, 255, 255, 0.09);
 }
 
@@ -6121,6 +6122,9 @@ body.environment--macos, body.environment--browser, body.environment--windows, b
 }
 .environment--macos .primary-protections .card-list--bordered, .environment--windows .primary-protections .card-list--bordered, .environment--browser .primary-protections .card-list--bordered {
   border-radius: 16px;
+}
+.primary-protections .card-list--bordered:has(.note--inline-info) {
+  border: 1px solid var(--pd-list-border);
 }
 .primary-protections .protection-toggle--on .protection-toggle__row:not(.protection-toggle__row--alt),
 .primary-protections .padding-x.protection-toggle--on {
