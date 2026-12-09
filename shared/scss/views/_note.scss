@@ -20,6 +20,37 @@
     }
 }
 
+// An info row under the protections toggle: icon and short text, on the page background.
+.note--inline-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 16px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: -0.08px;
+    // The page background, not the toggle's tinted one, as in the design
+    background: $white;
+
+    .body--theme-dark & {
+        background: $color-gray-90;
+        border-top-color: rgba(255, 255, 255, 0.09);
+    }
+}
+
+.note__icon {
+    flex-shrink: 0;
+
+    .body--theme-dark & {
+        color: rgba(255, 255, 255, 0.78);
+    }
+}
+
+.note__text {
+    margin: 0;
+}
+
 // this solves the case where the note is embedded inside the key-insight component
 .note--key-insight {
     margin-top: 12px;

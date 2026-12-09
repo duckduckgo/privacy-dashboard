@@ -23,6 +23,14 @@
         "title": "We temporarily turned Privacy Protections off as they appear to be breaking this site.",
         "note": "Headline when privacy protections are disabled by DDG"
     },
+    "userScriptsMainFrameOnly": {
+        "title": "To help this page load, some browser features that typically work in iframes were turned off.",
+        "note": "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+    },
+    "userScriptsMainFrameOnlyTrackerBlocking": {
+        "title": "Tracker blocking remains on.",
+        "note": "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+    },
     "protectionsDisabledRemoteOverride": {
         "title": "We recommend disabling Privacy Protections for this site to prevent the site from breaking.",
         "note": "Headline when privacy protections are disabled by user"
