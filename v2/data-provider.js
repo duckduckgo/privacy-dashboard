@@ -144,7 +144,8 @@ export class DataChannel extends EventTarget {
             this.domain = 'new tab'; // tab can be null for firefox new tabs
         } else {
             this.initAllowlisted(this.tab.protections.allowlisted, this.tab.protections.denylisted);
-            this.userScriptsMainFrameOnly = Boolean(this.tab.protections.userScriptsMainFrameOnly);
+            const protections = /** @type {import('../schema/__generated__/schema.types').ProtectionsStatus} */ (this.tab.protections);
+            this.userScriptsMainFrameOnly = Boolean(protections.userScriptsMainFrameOnly);
             if (this.tab.specialDomainName) {
                 this.domain = this.tab.specialDomainName; // eg "extensions", "options", "new tab"
             } else {
