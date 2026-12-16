@@ -24,6 +24,14 @@
     "title" : "Abbiamo temporaneamente disabilitato le Protezioni della Privacy perché sembra che stiano interrompendo il funzionamento del sito.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Per aiutare questa pagina a caricarsi, alcune funzionalità del browser che in genere funzionano negli iframe sono state disattivate.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Il blocco dei sistemi di tracciamento resta attivo.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Per evitare malfunzionamenti, ti consigliamo di disabilitare le Protezioni della Privacy per questo sito.",
     "note" : "Headline when privacy protections are disabled by user"

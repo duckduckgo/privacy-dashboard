@@ -24,6 +24,14 @@
     "title" : "Privremeno smo onemogućili zaštitu privatnosti jer se čini da ona ruši ovu web lokaciju.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Kako bi se ova stranica mogla učitati, isključene su neke značajke preglednika koje inače rade u iframeovima.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Blokiranje alata za praćenje i dalje je uključeno.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Preporučujemo onemogućavanje zaštite privatnosti za ovu web lokaciju kako biste spriječili njezin pad.",
     "note" : "Headline when privacy protections are disabled by user"

@@ -24,6 +24,14 @@
     "title" : "Lülitasime privaatsuskaitse ajutiselt välja, sest näib, et see häirib selle saidi tööd.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Selle lehe laadimise hõlbustamiseks lülitati välja mõned brauseri funktsioonid, mis tavaliselt iframe'ides töötavad.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Jälgija blokeerimine on endiselt sisse lülitatud.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Soovitame selle saidi privaatsuskaitse välja lülitada, et vältida häireid selle saidi kasutamisel.",
     "note" : "Headline when privacy protections are disabled by user"

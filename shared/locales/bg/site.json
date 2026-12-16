@@ -24,6 +24,14 @@
     "title" : "Изключихме временно защитите на поверителността, защото изглежда, че пречат на зареждането на този сайт.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "За да се зареди страницата, някои функции на браузъра, които обикновено работят във вградени рамки (iframe), бяха изключени.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Блокирането на проследяването остава включено.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Препоръчваме да деактивирате защитите на поверителността за този сайт, за да предотвратите срив на сайта.",
     "note" : "Headline when privacy protections are disabled by user"
