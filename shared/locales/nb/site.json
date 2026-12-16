@@ -24,6 +24,14 @@
     "title" : "Vi har midlertidig deaktivert personvernbeskyttelsene, da de ser ut til å få nettstedet til å slutte å fungere.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "For at denne siden skal lastes inn, ble noen nettleserfunksjoner som vanligvis fungerer i iframes, slått av.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Sporingsblokkering er fortsatt på.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Vi anbefaler å deaktivere personvernbeskyttelsene for dette nettstedet for å forhindre at det slutter å fungere som det skal.",
     "note" : "Headline when privacy protections are disabled by user"

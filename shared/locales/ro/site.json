@@ -24,6 +24,14 @@
     "title" : "Am dezactivat temporar Elementele de protecție a confidențialității, deoarece par să creeze disfuncții pe acest site.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Pentru ca această pagină să se încarce, au fost dezactivate unele funcții ale browserului care funcționează de obicei în cadre în linie.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Blocarea urmăririi rămâne activată.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Îți recomandăm să dezactivezi Elementele de protecție a confidențialității pentru acest site pentru a preveni disfuncțiile pe site.",
     "note" : "Headline when privacy protections are disabled by user"
