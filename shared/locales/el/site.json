@@ -24,6 +24,14 @@
     "title" : "Απενεργοποιήσαμε προσωρινά τις Προστασίες προσωπικών δεδομένων καθώς φαίνεται ότι διακόπτουν τη λειτουργία του ιστότοπου.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Για να διευκολυνθεί η φόρτωση αυτής της σελίδας, απενεργοποιήθηκαν ορισμένες λειτουργίες του προγράμματος περιήγησης που συνήθως λειτουργούν σε iframe.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Ο αποκλεισμός παρακολούθησης παραμένει ενεργός.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Προτείνουμε να απενεργοποιήσετε τις Προστασίες προσωπικών δεδομένων γι' αυτόν τον ιστότοπο ώστε να αποτρέψετε τη διακοπή λειτουργίας του ιστότοπου.",
     "note" : "Headline when privacy protections are disabled by user"

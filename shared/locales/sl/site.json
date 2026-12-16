@@ -24,6 +24,14 @@
     "title" : "Zaščito zasebnosti smo začasno onemogočili, ker je videti, da zato prihaja do napak na tem spletnem mestu.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Za lažje nalaganje te strani smo izklopili nekatere funkcije brskalnika, ki običajno delujejo v okvirjih iframe.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Blokiranje sledilnika ostaja vklopljeno.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Priporočamo, da za to spletno mesto onemogočite zaščite zasebnosti, da preprečite prekinitev delovanja spletnega mesta.",
     "note" : "Headline when privacy protections are disabled by user"

@@ -24,6 +24,14 @@
     "title" : "Мы временно отключили защиту конфиденциальности, так как она нарушала работу этого сайта.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Чтобы эта страница загрузилась, некоторые функции браузера, которые обычно работают во фреймах iframe, были отключены.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Блокировка трекеров остается включенной.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Рекомендуем отключить защиту конфиденциальности на этом сайте, чтобы не нарушать его работу.",
     "note" : "Headline when privacy protections are disabled by user"
