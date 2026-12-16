@@ -92,7 +92,8 @@ export const protectionsStatusSchema = z.object({
     unprotectedTemporary: z.boolean(),
     enabledFeatures: z.array(z.string()),
     allowlisted: z.boolean(),
-    denylisted: z.boolean()
+    denylisted: z.boolean(),
+    userScriptsMainFrameOnly: z.boolean().optional()
 });
 
 export const localeSettingsSchema = z.object({

@@ -1,5 +1,6 @@
-import { test } from '@playwright/test';
+import { test, expect } from '@playwright/test';
 import { testDataStates } from './utils/states-with-fixtures';
+import { MockData } from '../shared/js/ui/views/tests/generate-data.mjs';
 import { DashboardPage } from './DashboardPage';
 import { toggleFlows } from './utils/common-flows';
 import { heroBlockedFlows } from './utils/hero-flows';
@@ -53,6 +54,22 @@ test.describe('page data (with trackers)', () => {
 
 test.describe('Protections toggle', () => {
     toggleFlows((page) => DashboardPage.webkit(page));
+});
+
+test.describe('main-frame-only note', () => {
+    test('drops the tracker blocking line as soon as the switch is turned off', async ({ page }) => {
+        const state = new MockData({ url: 'https://example.com' });
+        /** @type {any} */ (state.protections).userScriptsMainFrameOnly = true;
+        const dash = await DashboardPage.webkit(page);
+        await dash.reducedMotion();
+        await dash.addState([state]);
+        const note = page.getByTestId('protectionHeader').locator('.note--inline-info');
+        await expect(note).toContainText('Tracker blocking remains on.');
+        // no new data arrives from native here, so the note must follow the switch, not the model
+        await dash.toggleProtectionsOff();
+        await expect(note).toBeVisible();
+        await expect(note).not.toContainText('Tracker blocking remains on.');
+    });
 });
 
 test.describe('open external links', () => {

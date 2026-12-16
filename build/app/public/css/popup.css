@@ -5831,6 +5831,33 @@ body.environment--macos, body.environment--browser, body.environment--windows, b
   background: rgba(85, 127, 243, 0.18);
 }
 
+.note--inline-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: -0.08px;
+  background: #ffffff;
+}
+.body--theme-dark .note--inline-info {
+  background: #222;
+  border-top-color: rgba(255, 255, 255, 0.09);
+}
+
+.note__icon {
+  flex-shrink: 0;
+}
+.body--theme-dark .note__icon {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.note__text {
+  margin: 0;
+}
+
 .note--key-insight {
   margin-top: 12px;
   margin-left: -16px;
@@ -6095,6 +6122,9 @@ body.environment--macos, body.environment--browser, body.environment--windows, b
 }
 .environment--macos .primary-protections .card-list--bordered, .environment--windows .primary-protections .card-list--bordered, .environment--browser .primary-protections .card-list--bordered {
   border-radius: 16px;
+}
+.primary-protections .card-list--bordered:has(.note--inline-info) {
+  border: 1px solid var(--pd-list-border);
 }
 .primary-protections .protection-toggle--on .protection-toggle__row:not(.protection-toggle__row--alt),
 .primary-protections .padding-x.protection-toggle--on {

@@ -24,6 +24,14 @@
     "title" : "Dočasne sme vypli ochranu súkromia, pretože sa zdá, že spôsobuje poruchy na tejto lokalite.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Aby sa táto stránka načítala, niektoré funkcie prehliadača, ktoré zvyčajne fungujú v prvkoch iframe, boli vypnuté.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Blokovanie sledovania zostáva zapnuté.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Odporúčame vypnúť ochranu súkromia pre túto lokalitu s cieľom zabrániť chybám.",
     "note" : "Headline when privacy protections are disabled by user"

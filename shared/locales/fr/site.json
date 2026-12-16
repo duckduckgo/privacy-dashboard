@@ -24,6 +24,14 @@
     "title" : "Nous avons temporairement désactivé les protections de confidentialité car elles semblent perturber ce site.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Pour aider cette page à se charger, certaines fonctionnalités du navigateur qui fonctionnent généralement dans les iframes ont été désactivées.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Le blocage de traqueur reste activé.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Nous vous recommandons de désactiver les protections de confidentialité sur ce site afin d'empêcher toute perturbation.",
     "note" : "Headline when privacy protections are disabled by user"

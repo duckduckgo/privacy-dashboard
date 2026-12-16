@@ -24,6 +24,14 @@
     "title" : "Laikinai išjungėme privatumo apsaugą, nes atrodo, kad ji trikdo šios svetainės veikimą.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Kad šis puslapis būtų įkeltas, išjungėme kai kurias paprastai „iframe“ rėmeliuose veikiančias naršyklės funkcijas.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Sekimo priemonių blokavimas tebeveikia.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Rekomenduojame išjungti šios svetainės privatumo apsaugą, kad svetainė veiktų tinkamai.",
     "note" : "Headline when privacy protections are disabled by user"

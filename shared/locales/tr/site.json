@@ -24,6 +24,14 @@
     "title" : "Bu sitede hatalara neden olduğu için Gizlilik Korumalarını geçici olarak kapattık.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "Bu sayfanın yüklenmesine yardımcı olmak için normalde iframe'lerde çalışan bazı tarayıcı özellikleri devre dışı bırakıldı.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "İzleyici engelleme açık kalmaya devam eder.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Sitede hataları önlemek için bu sitede Gizlilik Korumaları'nı devre dışı bırakmanızı öneririz.",
     "note" : "Headline when privacy protections are disabled by user"

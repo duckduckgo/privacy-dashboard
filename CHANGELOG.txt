@@ -1,1 +1,9 @@
-- [FIX][Rebrand] Fit the extension popup with the Email Protection bar (#632)
+- Merge pull request #633 from duckduckgo/alex/user-scripts-main-frame-only-note
+- Fix the Finnish tracker blocking line of the main-frame-only note
+- Add translations for the main-frame-only note
+- Show the main-frame-only note as neutral info
+- Drive the main-frame-only note from the protections switch
+- Use the copy review wording for the main-frame-only note
+- Say tracker blocking stays on only while protections are on
+- Show the main-frame-only note as an inline warning
+- Show a note when the page's user scripts run in the main frame only

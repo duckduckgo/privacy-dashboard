@@ -26,6 +26,10 @@
         "denylisted": {
             "description": "Is the current domain in the user's `denylist` - meaning, did the user override our remote/privacy config?",
             "type": "boolean"
+        },
+        "userScriptsMainFrameOnly": {
+            "description": "Were the page's user scripts limited to the main frame to help it load? Independent of the protections toggle.",
+            "type": "boolean"
         }
     }
 }

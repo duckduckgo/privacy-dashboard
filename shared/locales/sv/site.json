@@ -24,6 +24,14 @@
     "title" : "Vi har tillfälligt stängt av integritetsskydd eftersom det verkade göra att denna webbplats inte fungerade.",
     "note" : "Headline when privacy protections are disabled by DDG"
   },
+  "userScriptsMainFrameOnly" : {
+    "title" : "För att hjälpa den här sidan att läsas in stängdes vissa webbläsarfunktioner som vanligtvis fungerar i iframes av.",
+    "note" : "Shown after the user reloaded a page that kept crashing with our scripts in the main frame only"
+  },
+  "userScriptsMainFrameOnlyTrackerBlocking" : {
+    "title" : "Spårningsblockering är fortfarande aktiverad.",
+    "note" : "Appended to the note about browser features turned off in iframes, only while Privacy Protections are on for the site"
+  },
   "protectionsDisabledRemoteOverride" : {
     "title" : "Vi rekommenderar att du inaktiverar integritetsskydd för den här webbplatsen för att förhindra fel på webbplatsen.",
     "note" : "Headline when privacy protections are disabled by user"
